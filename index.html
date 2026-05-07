@@ -9,7 +9,14 @@
 
 <body>
     <div id="app"></div>
-    <script type="module" src="/src/start.ts"></script>
+    <form name="contato" data-netlify="true" netlify-honeypot="bot-field" hidden>
+        <input type="text" name="nome" />
+        <input type="text" name="empresa" />
+        <input type="email" name="email" />
+        <input type="tel" name="telefone" />
+        <textarea name="mensagem"></textarea>
+    </form>
+    <script type="module" src="/src/start.tsx"></script>
 </body>
 
 </html>

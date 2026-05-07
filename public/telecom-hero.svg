@@ -1,0 +1,38 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="120" y1="120" x2="980" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E2A47"/>
+      <stop offset="1" stop-color="#1B6DB1"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="220" y1="120" x2="920" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C3FF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#90E0FF" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#g1)"/>
+  <rect x="70" y="70" width="1060" height="660" rx="34" stroke="url(#g2)" stroke-width="2"/>
+  <circle cx="280" cy="240" r="110" fill="#D3EEFF" fill-opacity="0.16"/>
+  <circle cx="900" cy="560" r="140" fill="#D3EEFF" fill-opacity="0.1"/>
+  <path d="M160 600C280 510 380 560 500 470C650 360 730 420 850 340C910 300 980 280 1040 260" stroke="#A8E1FF" stroke-opacity="0.7" stroke-width="6" stroke-linecap="round"/>
+  <g opacity="0.9">
+    <rect x="220" y="310" width="160" height="100" rx="12" fill="#EAF7FF" fill-opacity="0.9"/>
+    <rect x="430" y="250" width="200" height="130" rx="12" fill="#EAF7FF" fill-opacity="0.94"/>
+    <rect x="690" y="330" width="220" height="120" rx="12" fill="#EAF7FF" fill-opacity="0.9"/>
+    <rect x="940" y="260" width="90" height="90" rx="12" fill="#EAF7FF" fill-opacity="0.94"/>
+  </g>
+  <g stroke="#1B6DB1" stroke-width="5" stroke-linecap="round">
+    <path d="M300 340L470 305"/>
+    <path d="M555 300L730 365"/>
+    <path d="M800 360L980 305"/>
+    <path d="M300 375L730 365"/>
+  </g>
+  <g fill="#1B6DB1">
+    <circle cx="300" cy="340" r="10"/>
+    <circle cx="470" cy="305" r="10"/>
+    <circle cx="555" cy="300" r="10"/>
+    <circle cx="730" cy="365" r="10"/>
+    <circle cx="800" cy="360" r="10"/>
+    <circle cx="980" cy="305" r="10"/>
+  </g>
+  <text x="110" y="140" fill="#EAF7FF" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">CTSystem Telecom</text>
+</svg>

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, BarChart3, Phone, Cloud, Network, Check, BookOpen, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -32,10 +33,18 @@ function Nav() {
           <span className="font-semibold tracking-tight">CTSystem</span>
         </a>
         <nav className="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
-          <a href="#solucoes" className="hover:text-foreground transition-colors">Soluções</a>
-          <a href="#metodologia" className="hover:text-foreground transition-colors">Metodologia</a>
-          <a href="#depoimentos" className="hover:text-foreground transition-colors">Depoimentos</a>
-          <a href="#contato" className="hover:text-foreground transition-colors">Contato</a>
+          <a href="#solucoes" className="hover:text-foreground transition-colors">
+            Soluções
+          </a>
+          <a href="#metodologia" className="hover:text-foreground transition-colors">
+            Metodologia
+          </a>
+          <a href="#depoimentos" className="hover:text-foreground transition-colors">
+            Depoimentos
+          </a>
+          <a href="#contato" className="hover:text-foreground transition-colors">
+            Contato
+          </a>
         </nav>
         <Button size="sm" asChild>
           <a href="#contato">Fale conosco</a>
@@ -75,8 +84,8 @@ function Hero() {
           de Telecom da sua empresa.
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-balance text-lg text-muted-foreground">
-          Consultoria, gestão mensal e soluções em TI e Telecom com metodologia
-          própria para otimizar recursos e garantir resultados contínuos.
+          Consultoria, gestão mensal e soluções em TI e Telecom com metodologia própria para
+          otimizar recursos e garantir resultados contínuos.
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <Button size="lg" className="group" asChild>
@@ -88,6 +97,15 @@ function Hero() {
           <Button size="lg" variant="outline" asChild>
             <a href="#solucoes">Conheça as soluções</a>
           </Button>
+        </div>
+
+        <div className="mx-auto mt-12 max-w-5xl overflow-hidden rounded-2xl border border-border bg-card shadow-[var(--shadow-elegant)]">
+          <img
+            src="/telecom-hero.svg"
+            alt="Ilustração de rede e gestão de telecom corporativo"
+            className="h-auto w-full"
+            loading="eager"
+          />
         </div>
 
         <div className="mx-auto mt-20 grid max-w-3xl grid-cols-3 gap-8 border-t border-border pt-10">
@@ -142,8 +160,8 @@ function Solutions() {
             Tudo o que sua empresa precisa em Telecom.
           </h2>
           <p className="mt-4 text-muted-foreground">
-            Da consultoria estratégica à operação contínua — soluções completas
-            para reduzir custos e elevar a qualidade dos serviços.
+            Da consultoria estratégica à operação contínua — soluções completas para reduzir custos
+            e elevar a qualidade dos serviços.
           </p>
         </div>
 
@@ -182,14 +200,14 @@ function About() {
             Especialistas em otimização de Telecom.
           </h2>
           <p className="mt-5 text-muted-foreground">
-            A CTSystem é uma empresa focada em redução de custos e otimização de
-            recursos de Telecom. Ajudamos nossos clientes a obter a melhor
-            relação custo-benefício dos serviços contratados das operadoras.
+            A CTSystem é uma empresa focada em redução de custos e otimização de recursos de
+            Telecom. Ajudamos nossos clientes a obter a melhor relação custo-benefício dos serviços
+            contratados das operadoras.
           </p>
           <p className="mt-4 text-muted-foreground">
-            Nossos consultores, com mais de 20 anos de experiência em Telecom e
-            TI, mapeiam oportunidades e implementam ações com foco em melhoria
-            contínua — usando metodologia e ferramentas exclusivas.
+            Nossos consultores, com mais de 20 anos de experiência em Telecom e TI, mapeiam
+            oportunidades e implementam ações com foco em melhoria contínua — usando metodologia e
+            ferramentas exclusivas.
           </p>
         </div>
         <ul className="space-y-4">
@@ -199,7 +217,10 @@ function About() {
             "Implantação de TEM e governança contínua",
             "Modelo de remuneração baseado em resultados",
           ].map((item) => (
-            <li key={item} className="flex items-start gap-3 rounded-xl border border-border bg-card p-4">
+            <li
+              key={item}
+              className="flex items-start gap-3 rounded-xl border border-border bg-card p-4"
+            >
               <span className="mt-0.5 grid h-6 w-6 place-items-center rounded-full bg-primary text-primary-foreground">
                 <Check className="h-3.5 w-3.5" />
               </span>
@@ -218,9 +239,8 @@ function Testimonial() {
       <div className="mx-auto max-w-4xl px-6 text-center">
         <Quote className="mx-auto h-10 w-10 text-accent" />
         <blockquote className="mt-6 text-balance text-2xl font-medium leading-snug tracking-tight md:text-3xl">
-          “Após a primeira análise das contas, criou-se uma expectativa de 30%
-          de economia. Ao final do trabalho, constatamos algo em torno de{" "}
-          <span className="text-accent">50%</span>.”
+          “Após a primeira análise das contas, criou-se uma expectativa de 30% de economia. Ao final
+          do trabalho, constatamos algo em torno de <span className="text-accent">50%</span>.”
         </blockquote>
         <div className="mt-8 text-sm">
           <div className="font-semibold">Jorge Vacarini</div>
@@ -245,9 +265,8 @@ function Methodology() {
                 Metodologia que dá resultados.
               </h2>
               <p className="mt-5 max-w-xl opacity-90">
-                Conheça a metodologia através do livro escrito pelo idealizador
-                da CTSystem, Claudio Basso — um guia prático de implementação
-                de TEM para grandes organizações.
+                Conheça a metodologia através do livro escrito pelo idealizador da CTSystem, Claudio
+                Basso — um guia prático de implementação de TEM para grandes organizações.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button size="lg" variant="secondary" asChild>
@@ -290,6 +309,22 @@ function Methodology() {
 }
 
 function CTA() {
+  const [showSuccess, setShowSuccess] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("enviado") !== "1") return;
+
+    setShowSuccess(true);
+    params.delete("enviado");
+    const query = params.toString();
+    const hash = window.location.hash || "#contato";
+    const nextUrl = `${window.location.pathname}${query ? `?${query}` : ""}${hash}`;
+    window.history.replaceState({}, "", nextUrl);
+  }, []);
+
   return (
     <section id="contato" className="border-t border-border py-24">
       <div className="mx-auto max-w-3xl px-6 text-center">
@@ -297,20 +332,92 @@ function CTA() {
           Pronto para reduzir seus custos de Telecom?
         </h2>
         <p className="mt-4 text-muted-foreground">
-          Solicite um diagnóstico sem compromisso. Nossa remuneração depende do
-          sucesso da operação — se não houver economia, você não paga nada.
+          Solicite um diagnóstico sem compromisso. Nossa remuneração depende do sucesso da operação
+          — se não houver economia, você não paga nada.
         </p>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Button size="lg" asChild>
-            <a href="mailto:contato@ctsystem.com.br">
-              Solicitar diagnóstico
-              <ArrowRight className="ml-1 h-4 w-4" />
-            </a>
-          </Button>
-          <Button size="lg" variant="outline" asChild>
-            <a href="#solucoes">Ver soluções</a>
-          </Button>
-        </div>
+        {showSuccess && (
+          <p className="mt-6 rounded-md border border-emerald-300 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
+            Mensagem enviada com sucesso. Nosso time vai entrar em contato em breve.
+          </p>
+        )}
+        <form
+          name="contato"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          action="/?enviado=1#contato"
+          className="mt-10 space-y-4 text-left"
+        >
+          <input type="hidden" name="form-name" value="contato" />
+          <p className="hidden">
+            <label>
+              Nao preencha este campo: <input name="bot-field" />
+            </label>
+          </p>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            <label className="space-y-2">
+              <span className="text-sm font-medium">Nome</span>
+              <input
+                name="nome"
+                type="text"
+                required
+                className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+              />
+            </label>
+            <label className="space-y-2">
+              <span className="text-sm font-medium">Empresa</span>
+              <input
+                name="empresa"
+                type="text"
+                className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+              />
+            </label>
+          </div>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            <label className="space-y-2">
+              <span className="text-sm font-medium">E-mail</span>
+              <input
+                name="email"
+                type="email"
+                required
+                className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+              />
+            </label>
+            <label className="space-y-2">
+              <span className="text-sm font-medium">Telefone</span>
+              <input
+                name="telefone"
+                type="tel"
+                className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+              />
+            </label>
+          </div>
+
+          <label className="space-y-2">
+            <span className="text-sm font-medium">Mensagem</span>
+            <textarea
+              name="mensagem"
+              required
+              rows={5}
+              className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+            />
+          </label>
+
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <Button size="lg" type="submit" className="group">
+              Enviar contato
+              <ArrowRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </Button>
+            <Button size="lg" variant="outline" asChild>
+              <a href="#solucoes">Ver soluções</a>
+            </Button>
+          </div>
+          <p className="text-center text-xs text-muted-foreground">
+            Ao enviar, você concorda em ser contatado pela equipe da CTSystem.
+          </p>
+        </form>
       </div>
     </section>
   );
@@ -327,9 +434,15 @@ function Footer() {
           <span>© {new Date().getFullYear()} CTSystem. Todos os direitos reservados.</span>
         </div>
         <div className="flex gap-6">
-          <a href="#solucoes" className="hover:text-foreground">Soluções</a>
-          <a href="#metodologia" className="hover:text-foreground">Metodologia</a>
-          <a href="#contato" className="hover:text-foreground">Contato</a>
+          <a href="#solucoes" className="hover:text-foreground">
+            Soluções
+          </a>
+          <a href="#metodologia" className="hover:text-foreground">
+            Metodologia
+          </a>
+          <a href="#contato" className="hover:text-foreground">
+            Contato
+          </a>
         </div>
       </div>
     </footer>
