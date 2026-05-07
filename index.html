@@ -4,12 +4,14 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/logo.png" />
     <title>CTSystem</title>
 </head>
 
 <body>
     <div id="app"></div>
-    <form name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden netlify>
+    <form name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/obrigado.html" hidden
+        netlify>
         <input type="hidden" name="form-name" value="contato" />
         <input type="text" name="bot-field" />
         <input type="text" name="nome" />

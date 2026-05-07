@@ -26,9 +26,7 @@ function Nav() {
     <header className="fixed top-0 z-50 w-full border-b border-border/40 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a href="#" className="flex items-center gap-2">
-          <div className="grid h-8 w-8 place-items-center rounded-md bg-[image:var(--gradient-hero)] text-primary-foreground font-bold text-sm">
-            CT
-          </div>
+          <img src="/logo.png" alt="CTSystem" className="h-8 w-auto" />
           <span className="font-semibold tracking-tight">CTSystem</span>
         </a>
         <nav className="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
@@ -323,7 +321,7 @@ function CTA() {
           method="POST"
           data-netlify="true"
           netlify-honeypot="bot-field"
-          action="/obrigado"
+          action="/obrigado.html"
           className="mt-10 space-y-4 text-left"
         >
           <input type="hidden" name="form-name" value="contato" />
