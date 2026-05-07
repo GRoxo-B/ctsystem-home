@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, BarChart3, Phone, Cloud, Network, Check, BookOpen, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -309,22 +308,6 @@ function Methodology() {
 }
 
 function CTA() {
-  const [showSuccess, setShowSuccess] = useState(false);
-
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("enviado") !== "1") return;
-
-    setShowSuccess(true);
-    params.delete("enviado");
-    const query = params.toString();
-    const hash = window.location.hash || "#contato";
-    const nextUrl = `${window.location.pathname}${query ? `?${query}` : ""}${hash}`;
-    window.history.replaceState({}, "", nextUrl);
-  }, []);
-
   return (
     <section id="contato" className="border-t border-border py-24">
       <div className="mx-auto max-w-3xl px-6 text-center">
@@ -335,17 +318,12 @@ function CTA() {
           Solicite um diagnóstico sem compromisso. Nossa remuneração depende do sucesso da operação
           — se não houver economia, você não paga nada.
         </p>
-        {showSuccess && (
-          <p className="mt-6 rounded-md border border-emerald-300 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
-            Mensagem enviada com sucesso. Nosso time vai entrar em contato em breve.
-          </p>
-        )}
         <form
           name="contato"
           method="POST"
           data-netlify="true"
           netlify-honeypot="bot-field"
-          action="/?enviado=1#contato"
+          action="/obrigado"
           className="mt-10 space-y-4 text-left"
         >
           <input type="hidden" name="form-name" value="contato" />
